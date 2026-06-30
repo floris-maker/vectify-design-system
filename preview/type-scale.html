@@ -1,0 +1,29 @@
+<!doctype html>
+<html><head><meta charset="utf-8"/>
+<title>Type Scale</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  body { margin:0; padding: 24px; background: var(--bg-0); }
+  table { width:100%; border-collapse: collapse; font: 400 13px var(--font-sans); }
+  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--border-2); }
+  th { font: 500 10px var(--font-mono); letter-spacing: .18em; text-transform: uppercase; color: var(--fg-3); background: rgba(255,255,255,.02); }
+  td.token { font: 500 12px var(--font-mono); color: var(--fg-3); width: 80px; }
+  td.size  { font: 500 12px var(--font-mono); color: var(--fg-2); width: 70px; }
+  td.weight { color: var(--fg-3); width: 70px; }
+  td.tracking { font: 500 12px var(--font-mono); color: var(--fg-3); width: 90px; }
+  td.sample { color: var(--fg-1); }
+</style></head>
+<body>
+  <table>
+    <thead><tr><th>Token</th><th>Size</th><th>Weight</th><th>Tracking</th><th>Sample</th></tr></thead>
+    <tbody>
+      <tr><td class="token">display</td><td class="size">128 / 56</td><td class="weight">600</td><td class="tracking">-0.035em</td><td class="sample" style="font-size:32px;font-weight:600;letter-spacing:-0.035em">Speak local.</td></tr>
+      <tr><td class="token">h1</td><td class="size">72 / 40</td><td class="weight">600</td><td class="tracking">-0.030em</td><td class="sample" style="font-size:24px;font-weight:600;letter-spacing:-0.03em">Build pipeline.</td></tr>
+      <tr><td class="token">h2</td><td class="size">56 / 32</td><td class="weight">600</td><td class="tracking">-0.025em</td><td class="sample" style="font-size:20px;font-weight:600;letter-spacing:-0.025em">Native outbound.</td></tr>
+      <tr><td class="token">h3</td><td class="size">36 / 24</td><td class="weight">600</td><td class="tracking">-0.020em</td><td class="sample" style="font-size:18px;font-weight:600">Real buying intent.</td></tr>
+      <tr><td class="token">body-lg</td><td class="size">24</td><td class="weight">400</td><td class="tracking">0</td><td class="sample" style="font-size:16px;color:var(--fg-2)">Marketing body</td></tr>
+      <tr><td class="token">body</td><td class="size">18</td><td class="weight">400</td><td class="tracking">0</td><td class="sample" style="font-size:14px;color:var(--fg-2)">Default UI body</td></tr>
+      <tr><td class="token">meta</td><td class="size">12</td><td class="weight">500</td><td class="tracking">+0.18em</td><td class="sample" style="font-family:var(--font-mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--fg-3)">EYEBROW LABEL</td></tr>
+    </tbody>
+  </table>
+</body></html>

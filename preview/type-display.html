@@ -1,0 +1,23 @@
+<!doctype html>
+<html><head><meta charset="utf-8"/>
+<title>Display + Headline Type</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  body { margin:0; padding:32px; background: var(--bg-0); }
+  .stack { display: flex; flex-direction: column; gap: 18px; }
+  .row { display: grid; grid-template-columns: 110px 1fr; gap: 24px; align-items: baseline; }
+  .meta { font: 500 11px var(--font-mono); letter-spacing: .18em; text-transform: uppercase; color: var(--fg-3); }
+  .display { font-size: 88px; font-weight: 700; letter-spacing: -0.035em; line-height: 1.0; color: var(--fg-1); }
+  .h1 { font-size: 56px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.02; }
+  .h2 { font-size: 40px; font-weight: 700; letter-spacing: -0.025em; line-height: 1.05; }
+  .h3 { font-size: 28px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.15; }
+  em.serif { font-family: var(--font-serif); font-style: italic; font-weight: 400; }
+</style></head>
+<body>
+  <div class="stack">
+    <div class="row"><span class="meta">Display · 88</span><span class="display">We build the <em class="serif">pipeline</em></span></div>
+    <div class="row"><span class="meta">H1 · 56</span><span class="h1">You close the <em class="serif">deals</em>.</span></div>
+    <div class="row"><span class="meta">H2 · 40</span><span class="h2">Drive more revenue consistently</span></div>
+    <div class="row"><span class="meta">H3 · 28</span><span class="h3">Let's engineer your growth</span></div>
+  </div>
+</body></html>

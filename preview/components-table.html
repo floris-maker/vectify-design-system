@@ -1,0 +1,26 @@
+<!doctype html>
+<html><head><meta charset="utf-8"/>
+<title>Pipeline Table</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  body { margin: 0; padding: 22px; background: var(--bg-0); }
+  table { width: 100%; border-collapse: collapse; background: var(--bg-2); border: 1px solid var(--border-2); border-radius: var(--r-xl); overflow: hidden; }
+  th { background: rgba(255,255,255,.02); border-bottom: 1px solid var(--border-2); text-align: left; padding: 12px 16px; font: 500 10px var(--font-mono); letter-spacing: .18em; text-transform: uppercase; color: var(--fg-3); }
+  td { padding: 14px 16px; border-bottom: 1px solid var(--border-3); border-right: 1px solid var(--border-3); color: var(--fg-2); font: 500 16px var(--font-sans); }
+  td:last-child { border-right: 0; }
+  tr.hl td { background: var(--bg-3); border-right-color: rgba(255,255,255,.10); color: var(--fg-1); }
+  .dot { display:inline-block; width:8px; height:8px; border-radius:999px; margin-right:8px; vertical-align: middle; }
+  .num { font-family: var(--font-mono); }
+  .pill { display:inline-block; padding: 3px 8px; border-radius: 999px; font: 500 11px var(--font-mono); letter-spacing: .1em; text-transform: uppercase; border: 1px solid var(--border-2); }
+</style></head>
+<body>
+  <table>
+    <thead><tr><th>Market</th><th>Sent</th><th>Reply</th><th>Booked</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>DE · Berlin</td><td class="num">12,840</td><td class="num" style="color:var(--orange-400)">8.4%</td><td class="num">47</td><td><span class="pill" style="color:#22c55e;border-color:rgba(34,197,94,.3)"><span class="dot" style="background:#22c55e"></span>Live</span></td></tr>
+      <tr class="hl"><td>FR · Paris</td><td class="num">9,210</td><td class="num" style="color:var(--orange-400)">6.9%</td><td class="num">31</td><td><span class="pill" style="color:#22c55e;border-color:rgba(34,197,94,.3)"><span class="dot" style="background:#22c55e"></span>Live</span></td></tr>
+      <tr><td>NL · Amsterdam</td><td class="num">5,640</td><td class="num">4.2%</td><td class="num">12</td><td><span class="pill" style="color:#f59e0b;border-color:rgba(245,158,11,.3)"><span class="dot" style="background:#f59e0b"></span>Warmup</span></td></tr>
+      <tr><td>IT · Milan</td><td class="num">7,310</td><td class="num">5.1%</td><td class="num">18</td><td><span class="pill" style="color:#22c55e;border-color:rgba(34,197,94,.3)"><span class="dot" style="background:#22c55e"></span>Live</span></td></tr>
+    </tbody>
+  </table>
+</body></html>

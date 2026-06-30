@@ -1,0 +1,57 @@
+Color Palette
+Primary background: Deep black (#050505) — creates maximum contrast and premium feel
+Card background: Slightly lighter black (#111113) — subtle depth without drawing away from content
+Accent color: Orange (orange-500, orange-400) — used strategically for CTAs, highlights, and emphasis
+Text hierarchy: White for primary content, white/80 for secondary, white/40-50 for tertiary/labels
+Borders: Minimal, subtle white with low opacity (white/[0.06], white/[0.04]) — barely visible but define structure
+
+Typography
+Font family: Inter (light to bold weights) — clean, modern, professional
+Heading sizes: Massive headlines (text-7xl to text-8xl on desktop, text-5xl to text-6xl on mobile) — designed for presentation impact
+Body copy: text-2xl minimum (text-3xl to text-4xl common) — ensures readability on large screens
+Labels/metadata: Tiny monospace uppercase (text-xs to text-sm, font-mono, uppercase, tracking-widest) — professional, technical feel
+
+Layout & Structure
+Bento card system: All content lives in dark cards with subtle borders, creating visual modularity
+Responsive columns: Heavy use of @lg:flex-row / flex-col to adapt from mobile stacking to desktop side-by-side
+Padding scale: p-6 base, @md:p-12, @lg:p-16 — scales generously with viewport
+Gap consistency: gap-4 to gap-6 between elements, @md:gap-8 and @lg:gap-12 for larger screens
+Full-height utilization: Slides use h-full with flex layouts to fill the canvas without vertical scrolling
+
+Visual Effects & Interactivity
+Card hover gradients: Subtle from-white/[0.03] or from-orange-500/5 gradients appear on hover (opacity-0 → opacity-100)
+Scale on hover: Cards slightly scale up (group-hover:scale-1.015) with smooth 0.25s transition
+Border accents: Orange-highlighted cards get border-orange-500/20 instead of white borders
+Background washes: Gradient overlays on accent sections (from-orange-500/5 to-transparent)
+
+Animation Style
+Entrance: All elements use staggered motion with initial={{ opacity: 0, scale/y: ... }} → animate={{ opacity: 1, scale/y: 0 }}
+Timing: Durations 0.6–0.8s, easing [0.23, 1, 0.32, 1] (custom cubic-bezier for smooth, premium feel)
+Cascading delays: Staggered by 0.08s–0.12s per element to create wave-like reveals
+Motion library: Uses motion/react for choreographed animations tied to scroll (via useInView)
+
+Icon Treatment
+Container style: 12–16px icons inside rounded boxes (rounded-2xl, rounded-full)
+Colors: White for neutral context, orange for emphasis/action
+Backgrounds: bg-white/5 for neutral, bg-orange-500/10 for accent cards
+Size consistency: w-12 h-12 base, scaling to w-16 h-16 on larger screens
+
+Spacing & Rhythm
+Content breathing room: Generous padding inside cards (6–12px per level)
+Vertical rhythm: Sections separated by consistent gaps (6–8px between major blocks)
+List rhythm: Items within lists get gap-8 to gap-10 for comfortable scanning
+Whitespace: The design embraces negative space — no cramming
+
+Data Visualization (Tables)
+Header rows: bg-white/[0.02] with border-b border-white/[0.06], labels in small monospace
+Data rows: Alternating subtle visual weight; highlighted rows get bg-[#161618] (slightly lighter)
+Column dividers: border-r border-white/[0.04] between columns; highlighted rows show border-white/10
+Typography: Numbers and values in text-2xl to text-3xl, larger than typical web tables
+
+Responsive Breakpoints
+Mobile (@ prefix baseline): Single column, tighter spacing, smaller text
+Tablet (@md:): Increased padding, text scales, some two-column layouts appear
+Desktop (@lg:, @xl:): Full multi-column grids, maximum spacing, largest typography
+Never uses: Standard Tailwind breakpoints (sm:, md: without @) — only container queries
+
+This is a premium dark-mode presentation design: minimal visual noise, maximum readability at large scale, strategic use of orange for navigation/emphasis, and smooth choreographed animations that guide the viewer's eye through each slide.

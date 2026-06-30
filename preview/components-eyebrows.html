@@ -1,0 +1,35 @@
+<!doctype html>
+<html><head><meta charset="utf-8"/>
+<title>Eyebrows + Badges</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  body { margin: 0; padding: 28px; background: var(--bg-0); display: flex; flex-direction: column; gap: 22px; }
+  .row { display:flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .meta { font: 500 11px var(--font-mono); letter-spacing: .18em; text-transform: uppercase; color: var(--fg-3); width: 110px; }
+  .eyebrow { font: 500 12px var(--font-mono); letter-spacing: .22em; text-transform: uppercase; color: var(--fg-3); }
+  .eyebrow.brand { color: var(--orange-500); }
+  .pill { display:inline-flex; align-items:center; gap: 6px; padding: 5px 10px; border-radius: 999px; font: 500 11px var(--font-mono); letter-spacing: .12em; text-transform: uppercase; border: 1px solid var(--border-2); color: var(--fg-2); background: rgba(255,255,255,.02); }
+  .pill .dot { width:6px;height:6px;border-radius:999px; }
+  .pill.live { color:#22c55e; border-color: rgba(34,197,94,.3); }
+  .pill.warm { color:#f59e0b; border-color: rgba(245,158,11,.3); }
+  .pill.danger { color:#ef4444; border-color: rgba(239,68,68,.3); }
+  .pill.brand { color: var(--orange-400); border-color: rgba(255,77,0,.35); background: rgba(255,77,0,.06); }
+</style></head>
+<body>
+  <div class="row"><span class="meta">Eyebrow</span><span class="eyebrow">PIPELINE / EU-DACH</span><span class="eyebrow brand">FEATURED · CASE STUDY</span></div>
+  <div class="row">
+    <span class="meta">Status</span>
+    <span class="pill live"><span class="dot" style="background:#22c55e"></span>Live</span>
+    <span class="pill warm"><span class="dot" style="background:#f59e0b"></span>Warmup</span>
+    <span class="pill danger"><span class="dot" style="background:#ef4444"></span>Bounced</span>
+    <span class="pill"><span class="dot" style="background:rgba(255,255,255,.5)"></span>Paused</span>
+  </div>
+  <div class="row">
+    <span class="meta">Tag</span>
+    <span class="pill brand">DACH</span>
+    <span class="pill brand">FRENCH</span>
+    <span class="pill brand">NORDICS</span>
+    <span class="pill">SaaS</span>
+    <span class="pill">FinTech</span>
+  </div>
+</body></html>

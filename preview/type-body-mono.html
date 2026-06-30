@@ -1,0 +1,29 @@
+<!doctype html>
+<html><head><meta charset="utf-8"/>
+<title>Body + Mono Type</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  body { margin:0; padding:28px; background: var(--bg-0); display:grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .col { background: var(--bg-2); border: 1px solid var(--border-2); border-radius: var(--r-lg); padding: 22px; }
+  .meta { font: 500 11px var(--font-mono); letter-spacing: .18em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 14px; }
+  .body-lg { font: 400 22px/1.45 var(--font-sans); color: var(--fg-2); margin-bottom: 14px; text-wrap: pretty; }
+  .body { font: 400 17px/1.55 var(--font-sans); color: var(--fg-2); margin-bottom: 14px; }
+  .body-sm { font: 400 14px/1.5 var(--font-sans); color: var(--fg-3); }
+  .mono-eyebrow { font: 500 12px var(--font-mono); letter-spacing: .18em; text-transform: uppercase; color: var(--orange-500); margin-bottom: 12px; }
+  .mono { font: 500 14px var(--font-mono); color: var(--fg-2); }
+  .num { font: 500 32px var(--font-mono); color: var(--fg-1); letter-spacing: -0.01em; }
+</style></head>
+<body>
+  <div class="col">
+    <div class="meta">Sans · Inter</div>
+    <div class="body-lg">Most outbound to Europe gets ignored because it's translated, not written.</div>
+    <div class="body">We hire native GTM engineers in each market and build the campaign from the prospect's side of the table.</div>
+    <div class="body-sm">11 markets · 28 native operators · Avg 3.2× reply rate.</div>
+  </div>
+  <div class="col">
+    <div class="meta">Mono · JetBrains Mono</div>
+    <div class="mono-eyebrow">PIPELINE / EU-DACH</div>
+    <div class="num">€2.4M</div>
+    <div class="mono" style="color: var(--fg-3); margin-top: 8px;">qualified · 47 meetings · 14d</div>
+  </div>
+</body></html>

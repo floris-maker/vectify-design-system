@@ -1,0 +1,24 @@
+<!doctype html>
+<html><head><meta charset="utf-8"/>
+<title>Motion Principles</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  body { margin: 0; padding: 24px; background: var(--bg-0); }
+  .stack { display:flex; flex-direction:column; gap: 14px; }
+  .row { display: grid; grid-template-columns: 130px 1fr 1fr; gap: 18px; align-items: center; padding: 14px 18px; background: var(--bg-2); border: 1px solid var(--border-2); border-radius: var(--r-md); }
+  .label { font: 500 11px var(--font-mono); letter-spacing: .18em; text-transform: uppercase; color: var(--fg-3); }
+  .value { font: 500 14px var(--font-mono); color: var(--fg-1); }
+  .desc { font: 400 13px var(--font-sans); color: var(--fg-3); }
+  .demo { width: 32px; height: 32px; border-radius: 8px; background: var(--orange-500); animation: slide 2.4s cubic-bezier(.23,1,.32,1) infinite; }
+  @keyframes slide { 0%,15% { transform: translateX(0) scale(.92); opacity:.4; } 50%, 75% { transform: translateX(120px) scale(1); opacity: 1; } 100% { transform: translateX(0) scale(.92); opacity: .4; } }
+</style></head>
+<body>
+  <div class="stack">
+    <div class="row"><span class="label">Easing</span><span class="value">cubic-bezier(.23, 1, .32, 1)</span><span class="desc">The only curve we use</span></div>
+    <div class="row"><span class="label">Fast</span><span class="value">150ms</span><span class="desc">Hover, focus, micro-interactions</span></div>
+    <div class="row"><span class="label">Base</span><span class="value">250ms</span><span class="desc">Card transforms, color transitions</span></div>
+    <div class="row"><span class="label">Slow / Stage</span><span class="value">600–800ms</span><span class="desc">Entrance reveals, scroll-triggered</span></div>
+    <div class="row"><span class="label">Stagger</span><span class="value">80–120ms</span><span class="desc">Cascade per element on entrance</span></div>
+    <div class="row" style="grid-template-columns:130px 1fr"><span class="label">Live demo</span><div class="demo"></div></div>
+  </div>
+</body></html>

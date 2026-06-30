@@ -1,0 +1,66 @@
+<!doctype html>
+<html><head><meta charset="utf-8"/>
+<title>Iconography</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  body { margin: 0; padding: 24px; background: var(--bg-0); display:flex; flex-direction:column; gap: 16px; }
+  .row { display:flex; gap: 16px; align-items: flex-start; }
+  .label { font: 500 11px var(--font-mono); letter-spacing: .18em; text-transform: uppercase; color: var(--fg-3); width: 110px; padding-top: 14px; }
+  .grid { flex: 1; display:grid; grid-template-columns: repeat(8, 1fr); gap: 10px; }
+  .cell { aspect-ratio: 1; background: var(--bg-2); border: 1px solid var(--border-2); border-radius: var(--r-md); display:flex; align-items:center; justify-content:center; color: var(--fg-1); }
+  .cell.orange { color: #ff5311; }
+  .cell.illust { aspect-ratio: 1.2; }
+  .meta { font: 400 12px var(--font-mono); color: var(--fg-3); letter-spacing: .12em; text-transform: uppercase; }
+</style></head>
+<body>
+  <div class="row">
+    <span class="label">UI · Lucide</span>
+    <div class="grid">
+      <div class="cell"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 7l8 6 8-6M4 7v10h16V7M4 7l8-4 8 4"/></svg></div>
+      <div class="cell"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
+      <div class="cell"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></div>
+      <div class="cell orange"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+      <div class="cell"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
+      <div class="cell"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
+      <div class="cell"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+      <div class="cell orange"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg></div>
+    </div>
+  </div>
+  <div class="row">
+    <span class="label">Brand · hand-drawn</span>
+    <div class="grid" style="grid-template-columns: repeat(4, 1fr); gap: 14px;">
+      <div class="cell illust">
+        <svg viewBox="0 0 160 120" width="100%" height="80%" fill="none" stroke="#ff5311" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="22" y="22" width="116" height="74" rx="6"/>
+          <line x1="14" y1="100" x2="146" y2="100"/>
+          <line x1="34" y1="80" x2="40" y2="80" stroke-width="6"/>
+          <line x1="54" y1="68" x2="60" y2="68" stroke-width="6"/><line x1="54" y1="80" x2="60" y2="80" stroke-width="6"/>
+          <line x1="74" y1="56" x2="80" y2="56" stroke-width="6"/><line x1="74" y1="68" x2="80" y2="68" stroke-width="6"/><line x1="74" y1="80" x2="80" y2="80" stroke-width="6"/>
+        </svg>
+      </div>
+      <div class="cell illust">
+        <svg viewBox="0 0 160 120" width="100%" height="80%" fill="none" stroke="#ff5311" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M 40 36 L 56 24 L 80 32 L 104 24 L 120 36 L 132 48 L 116 60 L 110 54 L 110 100 L 50 100 L 50 54 L 44 60 L 28 48 Z"/>
+          <path d="M 70 32 Q 80 42 90 32"/>
+        </svg>
+      </div>
+      <div class="cell illust">
+        <svg viewBox="0 0 160 120" width="100%" height="80%" fill="none" stroke="#ff5311" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="50" cy="48" r="12"/><circle cx="80" cy="40" r="14"/><circle cx="110" cy="48" r="12"/>
+          <path d="M 28 100 Q 30 70 50 70 Q 65 70 65 84"/>
+          <path d="M 58 100 Q 60 64 80 64 Q 100 64 102 100"/>
+          <path d="M 95 84 Q 95 70 110 70 Q 130 70 132 100"/>
+        </svg>
+      </div>
+      <div class="cell illust">
+        <svg viewBox="0 0 44 44" width="60%" height="80%" fill="none" stroke="#ff5311" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M 14.55 7.5 C 13.939 5.767 12.336 4.579 10.5 4.5 L 4.5 4.5 C 2.015 4.5 0 6.515 0 9 C 0 11.485 2.015 13.5 4.5 13.5 L 10.5 13.5 C 12.985 13.5 15 15.515 15 18 C 15 20.485 12.985 22.5 10.5 22.5 L 4.5 22.5 M 7.5 0 L 7.5 4.5 M 7.5 22.5 L 7.5 27" transform="translate(15 8)"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+  <div class="meta" style="display:flex;justify-content:space-between;">
+    <span>UI: Lucide 1.5px · Brand: 2.5–4px stroke, orange #FF5311, hand-drawn rounded caps</span>
+    <span>No emoji · No colored fills · Outlined only</span>
+  </div>
+</body></html>

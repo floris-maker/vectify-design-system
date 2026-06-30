@@ -1,0 +1,22 @@
+<!doctype html>
+<html><head><meta charset="utf-8"/>
+<title>Brand Color Palette</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  body { margin: 0; padding: 24px; background: var(--bg-0); }
+  .grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; }
+  .swatch { border-radius: var(--r-md); border: 1px solid var(--border-2); padding: 14px; aspect-ratio: 1.4; display: flex; flex-direction: column; justify-content: space-between; }
+  .name { font: 500 11px/1 var(--font-mono); letter-spacing: 0.18em; text-transform: uppercase; color: var(--fg-3); }
+  .hex { font: 500 12px/1 var(--font-mono); color: var(--fg-2); }
+  .label { font: 500 13px var(--font-sans); color: var(--fg-1); margin-top: auto; }
+</style></head>
+<body>
+  <div class="grid">
+    <div class="swatch" style="background:#050505"><span class="name">bg-0</span><div><div class="label">Page</div><span class="hex">#050505</span></div></div>
+    <div class="swatch" style="background:#0a0a0b"><span class="name">bg-1</span><div><div class="label">Section</div><span class="hex">#0a0a0b</span></div></div>
+    <div class="swatch" style="background:#111113"><span class="name">bg-2</span><div><div class="label">Card</div><span class="hex">#111113</span></div></div>
+    <div class="swatch" style="background:#161618"><span class="name">bg-3</span><div><div class="label">Row HL</div><span class="hex">#161618</span></div></div>
+    <div class="swatch" style="background:#1c1c1f"><span class="name">bg-4</span><div><div class="label">Hover</div><span class="hex">#1c1c1f</span></div></div>
+    <div class="swatch" style="background:#ff4d00;border-color:transparent"><span class="name" style="color:rgba(255,255,255,.85)">orange-500</span><div><div class="label" style="color:#fff">Brand</div><span class="hex" style="color:#fff">#F97316</span></div></div>
+  </div>
+</body></html>

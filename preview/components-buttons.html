@@ -1,0 +1,37 @@
+<!doctype html>
+<html><head><meta charset="utf-8"/>
+<title>Buttons</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  body { margin: 0; padding: 28px; background: var(--bg-0); display: flex; flex-direction: column; gap: 18px; }
+  .row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+  .meta { font: 500 11px var(--font-mono); letter-spacing: .18em; text-transform: uppercase; color: var(--fg-3); width: 90px; }
+  .pill-cta { display:inline-flex; align-items:center; gap:10px; padding:6px 6px 6px 22px; border-radius:999px; background:#fff; color:#0d0d0d; border:0; font:600 14px var(--font-sans); cursor:pointer; }
+  .pill-cta .knob { width:32px; height:32px; border-radius:999px; background:#0d0d0d; color:#fff; display:inline-flex; align-items:center; justify-content:center; }
+  .pill-peach { padding:10px 22px; border-radius:999px; background:#ffd9c4; color:#3d1a08; border:0; font:600 14px var(--font-sans); cursor:pointer; }
+  .pill-orange { display:inline-flex; align-items:center; gap:8px; padding:12px 22px; border-radius:999px; background:var(--orange-500); color:#fff; border:0; font:600 14px var(--font-sans); cursor:pointer; }
+  .pill-ghost { padding:12px 22px; border-radius:999px; background:transparent; color:var(--fg-1); border:1px solid var(--border-2); font:500 14px var(--font-sans); cursor:pointer; }
+</style></head>
+<body>
+  <div class="row">
+    <span class="meta">CTA · primary</span>
+    <button class="pill-cta">Talk to us
+      <span class="knob"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </button>
+    <button class="pill-cta">Get Started
+      <span class="knob"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </button>
+  </div>
+  <div class="row">
+    <span class="meta">Nav · peach</span>
+    <button class="pill-peach">Get Started</button>
+    <button class="pill-orange">Send campaign
+      <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </button>
+  </div>
+  <div class="row">
+    <span class="meta">Ghost</span>
+    <button class="pill-ghost">Learn More</button>
+    <button class="pill-ghost">View pipeline</button>
+  </div>
+</body></html>

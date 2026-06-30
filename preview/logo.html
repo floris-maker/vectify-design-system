@@ -1,0 +1,24 @@
+<!doctype html>
+<html><head><meta charset="utf-8"/>
+<title>Logo</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  body { margin: 0; padding: 0; background: var(--bg-0); }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
+  .panel { display:flex; align-items:center; justify-content:center; padding: 22px; height: 220px; position: relative; }
+  .panel.dark { background: var(--bg-0); }
+  .panel.ink  { background: #182E32; }
+  .meta { position: absolute; left: 14px; bottom: 12px; font: 500 10px var(--font-mono); letter-spacing: .18em; text-transform: uppercase; color: rgba(255,255,255,.5); }
+</style></head>
+<body>
+  <div class="grid">
+    <div class="panel dark">
+      <img src="../assets/vectify-logo-white.png" style="height:48px; display:block" alt="Vectify"/>
+      <span class="meta">Wordmark · on bg-0</span>
+    </div>
+    <div class="panel ink">
+      <img src="../assets/vectify-logo-white.png" style="height:48px; display:block" alt="Vectify"/>
+      <span class="meta">Wordmark · on ink-900</span>
+    </div>
+  </div>
+</body></html>

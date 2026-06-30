@@ -1,0 +1,36 @@
+<!doctype html>
+<html><head><meta charset="utf-8"/>
+<title>Hover & Press States</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  body { margin: 0; padding: 24px; background: var(--bg-0); display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .demo { background: var(--bg-2); border: 1px solid var(--border-2); border-radius: var(--r-lg); padding: 16px; display:flex; flex-direction: column; gap: 10px; }
+  .meta { font: 500 11px var(--font-mono); letter-spacing: .18em; text-transform: uppercase; color: var(--fg-3); }
+  .row { display:flex; gap: 10px; align-items: center; }
+  .btn { padding: 10px 16px; border-radius: 999px; font: 500 13px var(--font-sans); border: 1px solid transparent; cursor: pointer; }
+  .btn.p1 { background: var(--orange-500); color: #fff; }
+  .btn.p2 { background: var(--orange-400); color: #fff; }
+  .btn.p3 { background: var(--orange-500); color: #fff; transform: translateY(1px) scale(.99); }
+  .ghost { background: rgba(255,255,255,.04); color: var(--fg-1); border-color: var(--border-2); }
+  .ghost.h { background: rgba(255,255,255,.07); }
+  .desc { font: 400 12px var(--font-mono); color: var(--fg-3); }
+  .card { padding: 14px 16px; background: var(--bg-2); border: 1px solid var(--border-2); border-radius: 14px; transition: transform .25s cubic-bezier(.23,1,.32,1); }
+  .card.h { transform: scale(1.015); background: linear-gradient(180deg, rgba(255,255,255,.03), transparent), var(--bg-2); }
+</style></head>
+<body>
+  <div class="demo"><span class="meta">Primary button</span>
+    <div class="row"><button class="btn p1">Default</button><button class="btn p2">Hover</button><button class="btn p3">Press</button></div>
+    <span class="desc">orange-500 → orange-400 (hover) · translateY 1px (press)</span>
+  </div>
+  <div class="demo"><span class="meta">Ghost button</span>
+    <div class="row"><button class="btn ghost">Default</button><button class="btn ghost h">Hover</button></div>
+    <span class="desc">white/4 → white/7 background</span>
+  </div>
+  <div class="demo" style="grid-column: span 2"><span class="meta">Card</span>
+    <div class="row" style="gap:14px">
+      <div class="card" style="flex:1">Default — scale 1.0</div>
+      <div class="card h" style="flex:1">Hover — scale 1.015 + wash overlay</div>
+    </div>
+    <span class="desc">Cards never change brightness on hover; subtle scale + gradient wash only.</span>
+  </div>
+</body></html>

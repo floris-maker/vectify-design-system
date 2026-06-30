@@ -1,0 +1,22 @@
+<!doctype html>
+<html><head><meta charset="utf-8"/>
+<title>Elevation + Shadows</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  body { margin: 0; padding: 32px 28px; background: var(--bg-0); }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .card { background: var(--bg-2); border: 1px solid var(--border-2); border-radius: var(--r-xl); padding: 22px; min-height: 130px; display: flex; flex-direction: column; justify-content: space-between; }
+  .card.pop { box-shadow: 0 24px 60px rgba(0,0,0,0.55), 0 1px 0 rgba(255,255,255,0.06) inset; }
+  .card.base { box-shadow: 0 1px 0 rgba(255,255,255,0.04) inset, 0 8px 24px rgba(0,0,0,0.40); }
+  .card.orange { background: linear-gradient(180deg, rgba(255,77,0,0.06) 0%, transparent 60%), var(--bg-2); border-color: rgba(255,77,0,0.22); box-shadow: 0 0 0 1px rgba(255,77,0,0.32), 0 12px 40px -8px rgba(255,77,0,0.50); }
+  .name { font: 500 11px var(--font-mono); letter-spacing: .18em; text-transform: uppercase; color: var(--fg-3); }
+  .label { font: 600 18px var(--font-sans); color: var(--fg-1); letter-spacing: -0.01em; }
+  .desc { font: 400 12px var(--font-mono); color: var(--fg-3); }
+</style></head>
+<body>
+  <div class="grid">
+    <div class="card base"><span class="name">Card</span><div><div class="label">shadow-card</div><span class="desc">default lift</span></div></div>
+    <div class="card pop"><span class="name">Pop</span><div><div class="label">shadow-pop</div><span class="desc">menus, dialogs</span></div></div>
+    <div class="card orange"><span class="name" style="color:var(--orange-400)">Featured</span><div><div class="label">shadow-orange</div><span class="desc">primary CTA · accent card</span></div></div>
+  </div>
+</body></html>
